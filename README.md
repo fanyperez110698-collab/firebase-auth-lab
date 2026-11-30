@@ -14,10 +14,10 @@
 ## 🚀 Funcionalidades Implementadas
 
 * [x] Registro de usuarios
-* [x] Inicio de sesión
+* [x] Inicio de sesión ![Captura 1](Captura%20de%20pantalla%20(29).png)
 * [x] Gestión de sesión
 * [x] Protección de páginas privadas
-* [x] Cierre de sesión
+* [x] Cierre de sesión ![Captura 2](Captura%20de%20pantalla%20(30).png)
 
 ## ✍️ Observaciones
 
